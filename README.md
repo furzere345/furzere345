@@ -68,7 +68,63 @@ Salut, moi c'est **Sofiane**. J'aime comprendre comment les choses fonctionnent 
 <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-1e1e2e?style=flat-square&logo=python&logoColor=cba6f7" /></a>
 <a href="https://www.php.net/"><img src="https://img.shields.io/badge/PHP-1e1e2e?style=flat-square&logo=php&logoColor=cba6f7" /></a>
 <a href="https://developer.mozilla.org/fr/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-1e1e2e?style=flat-square&logo=javascript&logoColor=cba6f7" /></a>
-<a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-1e1e2e?style=flat-square&logo=typescript&logoColor=cba6f7" />
+<a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-1e1e2e?style=flat-square&logo=typescript&logoColor=cba6f7" /></a>
+<a href="https://developer.mozilla.org/fr/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-1e1e2e?style=flat-square&logo=html5&logoColor=cba6f7" /></a>
+<a href="https://developer.mozilla.org/fr/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-1e1e2e?style=flat-square&logo=css3&logoColor=cba6f7" /></a>
+<a href="https://cmake.org/"><img src="https://img.shields.io/badge/CMake-1e1e2e?style=flat-square&logo=cmake&logoColor=cba6f7" /></a>
+
+**Frameworks & UI**
+<a href="https://nodejs.org/"><img src="https://img.shields.io/badge/Node.js-1e1e2e?style=flat-square&logo=nodedotjs&logoColor=cba6f7" /></a>
+<a href="https://expressjs.com/"><img src="https://img.shields.io/badge/Express.js-1e1e2e?style=flat-square&logo=express&logoColor=cba6f7" /></a>
+<a href="https://symfony.com/"><img src="https://img.shields.io/badge/Symfony-1e1e2e?style=flat-square&logo=symfony&logoColor=cba6f7" /></a>
+<a href="https://react.dev/"><img src="https://img.shields.io/badge/React-1e1e2e?style=flat-square&logo=react&logoColor=cba6f7" /></a>
+<a href="https://nextjs.org/"><img src="https://img.shields.io/badge/Next.js-1e1e2e?style=flat-square&logo=nextdotjs&logoColor=cba6f7" /></a>
+<a href="https://openjfx.io/"><img src="https://img.shields.io/badge/JavaFX-1e1e2e?style=flat-square&logo=java&logoColor=cba6f7" /></a>
+
+**Bases de données, systèmes & infra**
+<a href="https://www.mysql.com/"><img src="https://img.shields.io/badge/MySQL-1e1e2e?style=flat-square&logo=mysql&logoColor=cba6f7" /></a>
+<a href="https://www.postgresql.org/"><img src="https://img.shields.io/badge/PostgreSQL-1e1e2e?style=flat-square&logo=postgresql&logoColor=cba6f7" /></a>
+<a href="https://www.microsoft.com/fr-fr/sql-server"><img src="https://img.shields.io/badge/SQL_Server-1e1e2e?style=flat-square&logo=microsoftsqlserver&logoColor=cba6f7" /></a>
+<a href="https://www.mongodb.com/"><img src="https://img.shields.io/badge/MongoDB-1e1e2e?style=flat-square&logo=mongodb&logoColor=cba6f7" /></a>
+<a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-1e1e2e?style=flat-square&logo=docker&logoColor=cba6f7" /></a>
+<a href="https://www.kernel.org/"><img src="https://img.shields.io/badge/Linux-1e1e2e?style=flat-square&logo=linux&logoColor=cba6f7" /></a>
+<a href="https://www.gnu.org/software/bash/"><img src="https://img.shields.io/badge/Bash-1e1e2e?style=flat-square&logo=gnubash&logoColor=cba6f7" /></a>
+<a href="https://learn.microsoft.com/fr-fr/windows/wsl/"><img src="https://img.shields.io/badge/WSL-1e1e2e?style=flat-square&logo=linux&logoColor=cba6f7" /></a>
+
+<details>
+  <summary><b>Voir le reste du setup (outils, IDE, systèmes & méthodes)</b></summary>
+  <br/>
+  <b>Outils & tests :</b>
+  <a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-1e1e2e?style=flat-square&logo=git&logoColor=cba6f7" /></a>
+  <a href="https://github.com/furzere345"><img src="https://img.shields.io/badge/GitHub-1e1e2e?style=flat-square&logo=github&logoColor=cba6f7" /></a>
+  <a href="https://junit.org/junit5/"><img src="https://img.shields.io/badge/JUnit_5-1e1e2e?style=flat-square&logo=junit5&logoColor=cba6f7" /></a>
+  <a href="https://getcomposer.org/"><img src="https://img.shields.io/badge/Composer-1e1e2e?style=flat-square&logo=composer&logoColor=cba6f7" /></a>
+  <a href="https://ollama.com/"><img src="https://img.shields.io/badge/Ollama-1e1e2e?style=flat-square&logo=ollama&logoColor=cba6f7" /></a>
+  <br/>
+  <b>IDE & design :</b>
+  <a href="https://code.visualstudio.com/"><img src="https://img.shields.io/badge/VS_Code-1e1e2e?style=flat-square&logo=visualstudiocode&logoColor=cba6f7" /></a>
+  <a href="https://www.jetbrains.com/idea/"><img src="https://img.shields.io/badge/IntelliJ_IDEA-1e1e2e?style=flat-square&logo=intellijidea&logoColor=cba6f7" /></a>
+  <a href="https://www.jetbrains.com/clion/"><img src="https://img.shields.io/badge/CLion-1e1e2e?style=flat-square&logo=clion&logoColor=cba6f7" /></a>
+  <a href="https://www.figma.com/"><img src="https://img.shields.io/badge/Figma-1e1e2e?style=flat-square&logo=figma&logoColor=cba6f7" /></a>
+  <br/>
+  <b>Systèmes :</b>
+  <a href="https://www.debian.org/"><img src="https://img.shields.io/badge/Debian-1e1e2e?style=flat-square&logo=debian&logoColor=cba6f7" /></a>
+  <a href="https://archlinux.org/"><img src="https://img.shields.io/badge/Arch_Linux-1e1e2e?style=flat-square&logo=archlinux&logoColor=cba6f7" /></a>
+  <br/><br/>
+  <b>Concepts & gestion de projet :</b> POO & principes SOLID • Architecture MVC • API REST • Tests unitaires • Virtualisation • UML / Merise • Agile / Scrum • Gantt / PERT
+</details>
+
+---
+
+## Activité & statistiques
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=furzere345&bg_color=1e1e2e&color=cba6f7&line=cba6f7&point=cdd6f4&area=true&hide_border=true" width="100%" alt="Activity Graph" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=furzere345&layout=compact&theme=catppuccin_mocha&hide_border=true" alt="Top Langages" />
+</p>
 <!--
 **furzere345/furzere345** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
