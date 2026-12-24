@@ -119,7 +119,7 @@ Salut, moi c'est **Sofiane**. J'aime comprendre comment les choses fonctionnent 
 ## Activité & statistiques
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=furzere345&bg_color=1e1e2e&color=cba6f7&line=cba6f7&point=cdd6f4&area=true&hide_border=true" width="100%" alt="Activity Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=furzere345&theme=catppuccin_mocha" width="100%" alt="Activité GitHub" />
 </p>
 
 <p align="center">
